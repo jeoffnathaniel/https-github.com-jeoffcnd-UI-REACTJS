@@ -1,0 +1,56 @@
+body, html {
+  margin: 10px;
+  padding: 10px;
+  font-family: 'Courier New', Courier, monospace;
+  background: linear-gradient(to bottom right, #e0f2ff, #7eb0f2);
+}
+
+.app {
+  display: flex; /*occupies avail space by group*/
+  flex-direction: column; /* arrange by column*/
+  align-items: center;
+  padding: 30px;
+}
+
+
+.navigation {
+
+}
+
+.nav-button {
+
+}
+
+.nav-button:hover{
+
+}
+
+.product-list{
+
+}
+
+.product {
+  background: linear-gradient(to top left, #ffffff, #b2dbff);
+  border: 1px solid #cce0ff;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  transition: 0.5s;
+}
+
+.product:hover{
+  box-shadow: 0 6px 12px rgba(0, 64, 128, 0.2);
+}
+
+.product img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background-color: #d0e6ff;
+}
+
+.product p {
+  margin: 5px 0 15px;
+}

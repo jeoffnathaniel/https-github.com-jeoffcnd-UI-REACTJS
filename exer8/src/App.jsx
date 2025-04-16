@@ -38,7 +38,7 @@ function App() {
   return (
     <div className="app-container">
       <div className="app">
-        <h1 className="main-header">Jeoff Nathaniel Conde CMSC 100 EX 09</h1>
+        <h1 className="main-header">Jeoff Nathaniel Conde CMSC 100 EX 09</h1> 
         <NavigationList data={menus} />
         <ProductList data={products} addToCart={addToCart} />
       </div>

@@ -25,7 +25,14 @@ function App() {
   };
 
   const removeFromCart = (index) => {
-  
+    const newCart = []; //create exmpty new cart
+    for (let i = 0; i < cart.length; i++) { // ilagay mo lahat dito 
+      if (i !== index) { // except doon sa gusto mo idelete
+        // https://www.w3schools.com/jsref/jsref_push.asp
+        newCart.push(cart[i]); 
+      }
+    }
+    setCart(newCart); // ipasa mo ung list (excluding ung sa niremove mo)
   };
 
   return (

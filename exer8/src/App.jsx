@@ -21,7 +21,7 @@ function App() {
   const [cart, setCart] = useState([]);
 
   const addToCart = (item) => {
-   
+    setCart([...cart, item]);
   };
 
   const removeFromCart = (index) => {

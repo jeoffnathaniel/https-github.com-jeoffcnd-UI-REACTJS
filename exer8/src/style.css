@@ -1,44 +1,77 @@
+
 body, html {
-  margin: 10px;
-  padding: 10px;
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
   background: linear-gradient(to bottom right, #e0f2ff, #7eb0f2);
 }
 
+
 .app {
-  display: flex; /*occupies avail space by group*/
-  flex-direction: column; /* arrange by column*/
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  padding: 30px;
+  padding: 20px;
 }
 
 
 .navigation {
-
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #ffffff;
+  padding: 15px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 64, 128, 0.1);
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 1200px;
+  background: linear-gradient(to top left, #ffffff, #6fbcff);
+  
+  
 }
 
 .nav-button {
-
+  padding: 12px 20px;
+  background: linear-gradient(to right, #4a90e2, #357ABD);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
 }
 
-.nav-button:hover{
-
+.nav-button:hover {
+  background: linear-gradient(to right, #5aa0f0, #4a90e2);
+  transform: translateY(-2px);
 }
 
-.product-list{
 
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 10px;
 }
+
 
 .product {
-  background: linear-gradient(to top left, #ffffff, #b2dbff);
+  background: linear-gradient(to top left, #ffffff, #6fbcff);
   border: 1px solid #cce0ff;
   border-radius: 10px;
-  padding: 30px;
+  padding: 20px;
   text-align: center;
-  transition: 0.5s;
+  box-shadow: 0 4px 8px rgba(0, 64, 128, 0.1);
+  transition: 0.3s;
+  
 }
 
-.product:hover{
+.product:hover {
   box-shadow: 0 6px 12px rgba(0, 64, 128, 0.2);
 }
 
@@ -51,25 +84,40 @@ body, html {
   background-color: #d0e6ff;
 }
 
+
 .product p {
   margin: 5px 0 15px;
-}
-
-
-.product button {
-  padding: 10px 30px;
-  background: #b2dbff;
-  color: white;
-  border: none;
-  border-radius: 20px;
-  cursor: pointer;
-  transition: background 2s ease;
-  font-weight: 800;
+  font-weight: 500;
+  color: #003366;
   
 }
 
+
+
+
+.product button {
+  padding: 10px 20px;
+  background: #357ABD;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-weight: 600;
+}
+
+.product button:active {
+  transform: scale(0.95);
+  background-color: #2a6bbf;
+}
+
 .product button:hover {
-  background: #2b8eff;
+  background: #4a90e2;
+}
+
+.product h3 {
+  font-weight: 700;
+  color: #003366;
 }
 
 
@@ -77,9 +125,58 @@ body, html {
   display: flex;
   justify-content: space-between;
   padding: 20px;
-} 
+}
 
 .app {
-  flex: 3
+  flex: 3;
+}
+
+.cart {
+  flex: 10px;
+  background: linear-gradient(to top left, #ffffff, #6fbcff);
+  padding: 20px;
+  margin-left: 20px;
+  border-radius: 10px;
+  margin-top: 35px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.cart h3 {
+  margin-top: 0;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  align-items: center;
+  gap: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  padding-bottom: 10px;
+}
+
+.cart-item button {
+  background-color: #ff5e5e;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.main-header {
+  background: linear-gradient(to top left, #ffffff, #6fbcff);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 1200px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 64, 128, 0.2);
+  font-size: 22px;
 }
 
